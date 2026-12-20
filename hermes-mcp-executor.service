@@ -1,0 +1,20 @@
+[Unit]
+Description=Hermes MCP Executor (expose Hermes task execution over MCP/HTTP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Adapter à votre installation : utilisateur, groupe docker, chemins.
+User=youruser
+Group=youruser
+SupplementaryGroups=docker
+WorkingDirectory=/opt/hermes-mcp-executor
+EnvironmentFile=-/opt/hermes-mcp-executor/.env
+ExecStart=/opt/hermes-mcp-executor/venv/bin/python /opt/hermes-mcp-executor/server.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

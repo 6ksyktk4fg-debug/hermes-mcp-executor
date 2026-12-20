@@ -1,0 +1,28 @@
+# Secrets & environnement
+.env
+.env.*
+!.env.example
+*.bak*
+/token
+*-token
+*.key
+*.pem
+*.crt
+certs/
+relay-token
+relay-hmac.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Données & runtime
+*.db
+*.log
+logs/
+deployments/

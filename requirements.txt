@@ -1,0 +1,8 @@
+# Dépendances principales (server.py, task_http.py) — versions testées en CI
+mcp==2.4.0
+uvicorn==0.58.0
+
+# Dépendances optionnelles pour voice_http.py (service voix STT/TTS) :
+# faster-whisper>=1.1
+# edge-tts>=7.0
+# (+ binaire ffmpeg sur l'hôte)
